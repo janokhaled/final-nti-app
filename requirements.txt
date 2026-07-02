@@ -5,6 +5,6 @@ streamlit
 joblib 
 matplotlib 
 seaborn
-tenserflow
+tensorflow
 
 
